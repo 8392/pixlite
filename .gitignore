@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.local
+apps/web/dist/
+apps/web/tsconfig.tsbuildinfo
+apps/api/.data/
+.idea/
+.vscode/*
+!.vscode/extensions.json

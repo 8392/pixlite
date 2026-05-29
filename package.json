@@ -1,0 +1,20 @@
+{
+  "name": "pixlite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lightweight image compress & resize tool — Vue + Bun",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n web,api -c blue,green \"bun run --filter @pixlite/web dev\" \"bun run --filter @pixlite/api dev\"",
+    "dev:web": "bun run --filter @pixlite/web dev",
+    "dev:api": "bun run --filter @pixlite/api dev",
+    "build": "bun run --filter @pixlite/web build",
+    "test": "bun run --filter @pixlite/api test",
+    "lint": "bun run --filter @pixlite/web lint"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
